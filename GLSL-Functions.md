@@ -1,0 +1,1 @@
+THREE.BAS provides a number of reusable GLSL functions available on the `THREE.BAS.ShaderChunk` object. You can include them in a material by referencing them in the `vertexFunctions` parameter
