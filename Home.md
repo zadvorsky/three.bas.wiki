@@ -1,3 +1,1 @@
-# Contents
-
-*
+INFORMATION OVERLOAD
